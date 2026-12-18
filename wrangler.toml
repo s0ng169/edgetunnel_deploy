@@ -1,0 +1,6 @@
+name = "edgetunnel-deploy"
+main = "_worker.js"
+compatibility_date = "2026-12-18"
+
+[vars]
+UUID = "f64a123d-0c20-4d9c-9139-e142ba1705e7"
